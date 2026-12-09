@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@300;400;500;600&display=swap');
+
+:root {
+  --black: #101010;
+  --gold: #d4af6a;
+  --ivory: #f8f5ef;
+  --beige: #e8dfd0;
+  --burgundy: #6b2938;
+  --grey: #777777;
+  --heading: 'Cormorant Garamond', Georgia, serif;
+  --body: 'Manrope', sans-serif;
+  font-family: var(--body);
+  color: var(--black);
+  background: var(--ivory);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; }
+button, a { font: inherit; }
+button { cursor: pointer; }
+img { display: block; max-width: 100%; }
+#root { min-height: 100svh; }

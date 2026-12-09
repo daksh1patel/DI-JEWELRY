@@ -1,0 +1,1 @@
+Admin page implementation lives in `AdminApp.jsx`. Supabase project and SQL setup instructions are in the workspace root `SUPABASE_SETUP.md`.
